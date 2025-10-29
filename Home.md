@@ -1,7 +1,7 @@
 **QRコードを紛失してしまう場合がございますので、このページをブラウザでお気に入り登録してください。**
 # 目次
-- [各部名称](https://github.com/minnesota2131/ZA_1.4/wiki/#各部名称)
 - [[使い方]]
+- [各部名称](https://github.com/minnesota2131/ZA_1.4/wiki/#各部名称)
 - [注意事項](https://github.com/minnesota2131/ZA_1.4/wiki/#注意事項)
 - [自動化機能](https://github.com/minnesota2131/ZA_1.4/wiki/#自動化機能)
 
