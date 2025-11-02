@@ -1,9 +1,10 @@
 **QRコードを紛失してしまう場合がございますので、このページをブラウザでお気に入り登録してください。**
 ## 目次
 - [[使い方]]
+- [機能説明](https://github.com/minnesota2131/ZA_1.4/wiki/#自動化機能)
 - [[各部名称]]
 - [注意事項](https://github.com/minnesota2131/ZA_1.4/wiki/#注意事項)
-- [自動化機能](https://github.com/minnesota2131/ZA_1.4/wiki/#自動化機能)
+
 
 ## 機能説明
 1. [[ベンチ厳選]]
